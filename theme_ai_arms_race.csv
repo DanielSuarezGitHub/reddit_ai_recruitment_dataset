@@ -1,0 +1,228 @@
+id,title,body,url,score,subreddit,combined_text
+1n988wu,"How to see Hirevue questions?
+Do you know how to see questions beforehand? I read an post about it but im not sure if it still works.",,https://www.reddit.com/r/recruitinghell/comments/1n988wu/how_to_see_hirevue_questions_do_you_know_how_to/,2,recruitinghell,"How to see Hirevue questions?
+Do you know how to see questions beforehand? I read an post about it but im not sure if it still works. "
+1nic1vo,HireVue,Are you recorded during the game based assessments in HireVue? I covered my camera after I completed my video interview. But I’m curious if my microphone is still on during the game assessments and if they can hear what im saying…..,https://www.reddit.com/r/recruitinghell/comments/1nic1vo/hirevue/,1,recruitinghell,HireVue Are you recorded during the game based assessments in HireVue? I covered my camera after I completed my video interview. But I’m curious if my microphone is still on during the game assessments and if they can hear what im saying…..
+1np208x,Hirevue Practice,"Hi everyone,
+
+I just failed a Hirevue for a job that I really wanted. I was wondering if there are any similar software programs like Hirevue that I can practice with, where I can see how they score you. 
+
+  
+Any general advice to improve one-way interviews would also help. I hate that every company now has a virtual one-way interview now. ",https://www.reddit.com/r/recruitinghell/comments/1np208x/hirevue_practice/,0,recruitinghell,"Hirevue Practice Hi everyone,
+
+I just failed a Hirevue for a job that I really wanted. I was wondering if there are any similar software programs like Hirevue that I can practice with, where I can see how they score you. 
+
+  
+Any general advice to improve one-way interviews would also help. I hate that every company now has a virtual one-way interview now. "
+1nj8q0b,I built an open-source alternative to Cluely - Real-time AI interview assistant that's completely transparent,"
+Been seeing a lot of buzz around Cluely lately - the ""undetectable AI"" that gives you answers during meetings and interviews. While the concept is solid, I had some concerns about the closed-source approach and the emphasis on being ""undetectable.""
+
+So I built my own open-source version that focuses on transparency and self-hosting.
+
+**What it does:**
+- Real-time audio transcription using faster-whisper
+- AI-powered question detection and answering  
+- Clean web UI for monitoring everything live
+- Multi-platform support (Windows/Mac/Linux)
+
+**Key differences from Cluely:**
+- **100% open source** - You can see exactly what it's doing
+- **Self-hosted** - Your audio never leaves your machine
+- **Transparent** - No ""undetectable"" claims, you control the privacy
+- **Free** - No subscription fees
+- **Customizable** - Modify the AI prompts, UI, everything
+
+**Tech stack:**
+- Python backend with WebSocket server
+- faster-whisper for STT (much faster than OpenAI's API)
+- OpenAI API for question detection/answering
+- Vanilla JS frontend (single HTML file)
+
+The whole thing runs locally - audio is processed on your machine, only the detected questions go to OpenAI's API for answers.
+
+I know not everyone needs this level of control, but for those who do, it's nice to have an open alternative.
+
+GitHub: https://github.com/iluxu/Trotski
+
+Thoughts? Any features you'd want to see added?",https://github.com/iluxu/Trotski,1,recruitinghell,"I built an open-source alternative to Cluely - Real-time AI interview assistant that's completely transparent 
+Been seeing a lot of buzz around Cluely lately - the ""undetectable AI"" that gives you answers during meetings and interviews. While the concept is solid, I had some concerns about the closed-source approach and the emphasis on being ""undetectable.""
+
+So I built my own open-source version that focuses on transparency and self-hosting.
+
+**What it does:**
+- Real-time audio transcription using faster-whisper
+- AI-powered question detection and answering  
+- Clean web UI for monitoring everything live
+- Multi-platform support (Windows/Mac/Linux)
+
+**Key differences from Cluely:**
+- **100% open source** - You can see exactly what it's doing
+- **Self-hosted** - Your audio never leaves your machine
+- **Transparent** - No ""undetectable"" claims, you control the privacy
+- **Free** - No subscription fees
+- **Customizable** - Modify the AI prompts, UI, everything
+
+**Tech stack:**
+- Python backend with WebSocket server
+- faster-whisper for STT (much faster than OpenAI's API)
+- OpenAI API for question detection/answering
+- Vanilla JS frontend (single HTML file)
+
+The whole thing runs locally - audio is processed on your machine, only the detected questions go to OpenAI's API for answers.
+
+I know not everyone needs this level of control, but for those who do, it's nice to have an open alternative.
+
+GitHub: https://github.com/iluxu/Trotski
+
+Thoughts? Any features you'd want to see added?"
+1k17hur,HireVue Interview Tips,"Hello there, 
+
+I am required to do a HireVue Interview. I read up on it and I see that in addition to the video interview, I am required to do the games assessment. I have always struggled with those, failed dismally and lost out on job opportunities. 
+Is there any AI tool that I can connect on the day of the interview to help with the games? ",https://www.reddit.com/r/recruitinghell/comments/1k17hur/hirevue_interview_tips/,0,recruitinghell,"HireVue Interview Tips Hello there, 
+
+I am required to do a HireVue Interview. I read up on it and I see that in addition to the video interview, I am required to do the games assessment. I have always struggled with those, failed dismally and lost out on job opportunities. 
+Is there any AI tool that I can connect on the day of the interview to help with the games? "
+1jv7dkj,How to see Hirevue questions?,Do you know how to see questions beforehand? I read an old post about it but im not sure if it still works. Please help me 🙏,https://www.reddit.com/r/recruitinghell/comments/1jv7dkj/how_to_see_hirevue_questions/,2,recruitinghell,How to see Hirevue questions? Do you know how to see questions beforehand? I read an old post about it but im not sure if it still works. Please help me 🙏
+1iy4iul,Using Nvidia AI Eye contact feature with Hirevue?,"Hi there,
+
+I got an interview using the HireVue service and I hate one way interviews. I heard HireVue require you to look at the camera and by more lively to be more successful.
+
+The Nvidia AI eye contact comes off as creepy sometimes but if it is being assessed by AI this shouldn't be an issue?
+
+Wanted thoughts on this. Thanks!
+
+Edit: The eye contact feature makes it so that you are looking at the camera even if you aren't",https://www.reddit.com/r/recruitinghell/comments/1iy4iul/using_nvidia_ai_eye_contact_feature_with_hirevue/,3,recruitinghell,"Using Nvidia AI Eye contact feature with Hirevue? Hi there,
+
+I got an interview using the HireVue service and I hate one way interviews. I heard HireVue require you to look at the camera and by more lively to be more successful.
+
+The Nvidia AI eye contact comes off as creepy sometimes but if it is being assessed by AI this shouldn't be an issue?
+
+Wanted thoughts on this. Thanks!
+
+Edit: The eye contact feature makes it so that you are looking at the camera even if you aren't"
+1j8y71q,AI Interview,"I've seen those videos of people in virtual interviews where the interviewer asks a question and it transcribes their inquiry and generates a response as to how to answer that question in a way that's professional and will be more likely what they want to hear. You basically download the app, and place it next to your laptop camera and it listens to their question and helps you articulate a response that you then read from the phone screen without looking down to make it obvious you're reading from a script.
+
+What program is this and for those who have used it, what was your experience? Is it a subscription, and if so, how much does it cost and is it worth it in your opinion? Was it user-friendly, did it help you articulate a timely response to more difficult questions? ",https://www.reddit.com/r/recruitinghell/comments/1j8y71q/ai_interview/,1,recruitinghell,"AI Interview I've seen those videos of people in virtual interviews where the interviewer asks a question and it transcribes their inquiry and generates a response as to how to answer that question in a way that's professional and will be more likely what they want to hear. You basically download the app, and place it next to your laptop camera and it listens to their question and helps you articulate a response that you then read from the phone screen without looking down to make it obvious you're reading from a script.
+
+What program is this and for those who have used it, what was your experience? Is it a subscription, and if so, how much does it cost and is it worth it in your opinion? Was it user-friendly, did it help you articulate a timely response to more difficult questions? "
+1iizp36,Does Anyone Know If You Can Still Search For The HireVue Interview Questions Through Inspect On Chrome,"basically the title, I have a HireVue recorded video interview for a Disney internship, and I had read that you can search for the specific questions they'll ask you by using inspect on chrome and searching in Network for ?future. This seems to have been patched by HireVue, but I was not sure if someone found a new way?",https://www.reddit.com/r/recruitinghell/comments/1iizp36/does_anyone_know_if_you_can_still_search_for_the/,2,recruitinghell,"Does Anyone Know If You Can Still Search For The HireVue Interview Questions Through Inspect On Chrome basically the title, I have a HireVue recorded video interview for a Disney internship, and I had read that you can search for the specific questions they'll ask you by using inspect on chrome and searching in Network for ?future. This seems to have been patched by HireVue, but I was not sure if someone found a new way?"
+1hgh7p7,AI Interview Prep Tools worth the Investment?,"After getting laid off a few months ago, I’ve been struggling to find a new job in electronic structure engineer engineering. As a woman in tech, the journey hasn’t been easy—it’s been exhausting and filled with moments of self-doubt. But finally, I’ve landed a couple of interviews! 
+
+I'm not good at conversation, to make sure I’m fully prepared, I decided to try two of the most popular AI interview prep tools: Final Round AI and Sensei Copilot AI. Honestly, I found both helpful, but I lean toward Final Round AI because it seems to focus more on behavioral interviews (which I struggle with) and gives detailed explanations for improvement.
+
+Now that my free trial has ended, I’m debating whether it’s worth paying for a subscription. Have any of you used these tools long-term? Did they actually make a difference in landing a job?",https://www.reddit.com/r/recruitinghell/comments/1hgh7p7/ai_interview_prep_tools_worth_the_investment/,2,recruitinghell,"AI Interview Prep Tools worth the Investment? After getting laid off a few months ago, I’ve been struggling to find a new job in electronic structure engineer engineering. As a woman in tech, the journey hasn’t been easy—it’s been exhausting and filled with moments of self-doubt. But finally, I’ve landed a couple of interviews! 
+
+I'm not good at conversation, to make sure I’m fully prepared, I decided to try two of the most popular AI interview prep tools: Final Round AI and Sensei Copilot AI. Honestly, I found both helpful, but I lean toward Final Round AI because it seems to focus more on behavioral interviews (which I struggle with) and gives detailed explanations for improvement.
+
+Now that my free trial has ended, I’m debating whether it’s worth paying for a subscription. Have any of you used these tools long-term? Did they actually make a difference in landing a job?"
+1ghm18y,"Pre-Recorded Interview, but only one attempt. Can I use OBS to feed a pre-recorded video as webcam input ( Hirevue / Yello )","Pretty much the title. I've seen posts hating on pre-recorded one-way interviews here, [as well as a former exploit that exposed the questions before you could see them](https://www.reddit.com/r/recruitinghell/comments/uezc82/i_found_a_way_to_view_hirevues_interview/)
+
+  
+But what about recording your best answer and feeding it to webcam input? My interview setup allows us infinite time after we see the question, but only one attempt once it's time to hit record.
+
+Best solution I've seen is OBS and OBS Virtualcam. I'd love to know if anyone's done this, if it's detectable(or rather will they), etc",https://www.reddit.com/r/recruitinghell/comments/1ghm18y/prerecorded_interview_but_only_one_attempt_can_i/,1,recruitinghell,"Pre-Recorded Interview, but only one attempt. Can I use OBS to feed a pre-recorded video as webcam input ( Hirevue / Yello ) Pretty much the title. I've seen posts hating on pre-recorded one-way interviews here, [as well as a former exploit that exposed the questions before you could see them](https://www.reddit.com/r/recruitinghell/comments/uezc82/i_found_a_way_to_view_hirevues_interview/)
+
+  
+But what about recording your best answer and feeding it to webcam input? My interview setup allows us infinite time after we see the question, but only one attempt once it's time to hit record.
+
+Best solution I've seen is OBS and OBS Virtualcam. I'd love to know if anyone's done this, if it's detectable(or rather will they), etc"
+1gji6ri,I've built an AI Interview Coach to help practise job interviews. Just copy and paste the job spec + your CV in the box and just start training yourself,,https://interview-me-anam.com,0,recruitinghell,I've built an AI Interview Coach to help practise job interviews. Just copy and paste the job spec + your CV in the box and just start training yourself 
+1j516fl,Don’t use AI tools as an interviewee during the remote screening,"As a disclaimer:  I am an honest to God fair tech interviewer, at a small company that does not play the games that many complain about here.  
+
+I just got off a phone screen with a candidate that seemed great on paper, seemed to have a great temperament but I could immediately tell was using an interview AI assistant that listened in on the call and streamed answers.  Answers sounded way too robotic and verbose, devoid of passion.  The dead give away, their eyes were scrolling left to right; did a good job making it slight but you can tell.  Maybe this will work at a big company against an HR screener but I’m an engineer. You can tell when someone is full of it when talking shop.  I work with AI, so I knew what answers it couldn’t answer well: “what about your upbringing made you choose the career you are in?” (usually AI tools only have access to your professional career), “What makes you excited about this role? Why do you want it?” (AI is so bad at expressing passion in a truly human way), etc.  I probably would have passed them to the next round if they were just open and honest.  I wanted to ask, “hey are you using a bot and can you shut that off?” but the ways of HR are apparently mysterious and I was advised not to do that. 
+
+TLDR; just be careful with AI interview tools, it’s pretty obvious. 
+
+Edit:
+
+- Not saying AI use is bad overall during the interview process.  I am saying that during the live portions, you should not use AI to think for you. 
+- We use AI in our product not in the hiring process
+- I asked the silly questions in reaction to sensing AI use, these are not the normal questions I ask. 
+
+Edit 2:  
+
+I think my overall point is that this interviewee would have done better without AI then with",https://www.reddit.com/r/recruitinghell/comments/1j516fl/dont_use_ai_tools_as_an_interviewee_during_the/,7,recruitinghell,"Don’t use AI tools as an interviewee during the remote screening As a disclaimer:  I am an honest to God fair tech interviewer, at a small company that does not play the games that many complain about here.  
+
+I just got off a phone screen with a candidate that seemed great on paper, seemed to have a great temperament but I could immediately tell was using an interview AI assistant that listened in on the call and streamed answers.  Answers sounded way too robotic and verbose, devoid of passion.  The dead give away, their eyes were scrolling left to right; did a good job making it slight but you can tell.  Maybe this will work at a big company against an HR screener but I’m an engineer. You can tell when someone is full of it when talking shop.  I work with AI, so I knew what answers it couldn’t answer well: “what about your upbringing made you choose the career you are in?” (usually AI tools only have access to your professional career), “What makes you excited about this role? Why do you want it?” (AI is so bad at expressing passion in a truly human way), etc.  I probably would have passed them to the next round if they were just open and honest.  I wanted to ask, “hey are you using a bot and can you shut that off?” but the ways of HR are apparently mysterious and I was advised not to do that. 
+
+TLDR; just be careful with AI interview tools, it’s pretty obvious. 
+
+Edit:
+
+- Not saying AI use is bad overall during the interview process.  I am saying that during the live portions, you should not use AI to think for you. 
+- We use AI in our product not in the hiring process
+- I asked the silly questions in reaction to sensing AI use, these are not the normal questions I ask. 
+
+Edit 2:  
+
+I think my overall point is that this interviewee would have done better without AI then with"
+1n3eyvh,They don’t want to hire good candidates. They want to hire AI cheaters.,"
+
+I’ve taken part in several recruitment processes. The questions they ask are not about testing your understanding of a problem, they’re ridiculous, just checking if you memorized these interview questions by heart.
+
+I’ve been preparing for interviews for 4 months already, solving coding problems on leet code daily. But then they ask me questions that only test memory, things you can find in book, ask chatGPT, not problem solving skills. They drill you on useless details, like whether a syntax was allowed in version 5 of a language versus version 6.
+
+At first I thought I needed to prepare more, that maybe I was failing because I didn’t review enough of these aspects. But recently I realized I’m done. This is not a skills evaluation. It’s a malicious interview process designed to make you fail. In the end they don’t want to hire anyone. They build the whole process to be unbearable, filtering not for the best candidate but for the most desperate one.
+
+So I decided I’ll play their own game. I downloaded an AI interview tool and from now on I’m going to use it. I’m done with their bullshit and ridiculous process. I’ll play their stupid game. No more wasting time preparing. I’ll just open AI and ride the wave.
+
+I’ve been in processes where I answered the majority of their questions correctly and still got rejected. There’s no way a candidate passes without AI. The way their process works, it basically forces you to use AI.
+
+First stage, a take home task. I don’t give a fuck anymore, I just send them a solution generated in 5 minutes, don’t even check it.
+Then a zoom meeting, I launch the AI tool and don’t give a fuck. They want 100 percent accuracy anyway.
+
+I was honest at first and didn’t cheat, but even if you think too long it’s a problem for them and they will send you rejection.
+Now my stress level has never been lower. I don’t give a fuck, I just use AI for interviews. I wake up 5 minutes before the call, launch AI, and read what it generates for me.
+
+",https://www.reddit.com/r/recruitinghell/comments/1n3eyvh/they_dont_want_to_hire_good_candidates_they_want/,0,recruitinghell,"They don’t want to hire good candidates. They want to hire AI cheaters. 
+
+I’ve taken part in several recruitment processes. The questions they ask are not about testing your understanding of a problem, they’re ridiculous, just checking if you memorized these interview questions by heart.
+
+I’ve been preparing for interviews for 4 months already, solving coding problems on leet code daily. But then they ask me questions that only test memory, things you can find in book, ask chatGPT, not problem solving skills. They drill you on useless details, like whether a syntax was allowed in version 5 of a language versus version 6.
+
+At first I thought I needed to prepare more, that maybe I was failing because I didn’t review enough of these aspects. But recently I realized I’m done. This is not a skills evaluation. It’s a malicious interview process designed to make you fail. In the end they don’t want to hire anyone. They build the whole process to be unbearable, filtering not for the best candidate but for the most desperate one.
+
+So I decided I’ll play their own game. I downloaded an AI interview tool and from now on I’m going to use it. I’m done with their bullshit and ridiculous process. I’ll play their stupid game. No more wasting time preparing. I’ll just open AI and ride the wave.
+
+I’ve been in processes where I answered the majority of their questions correctly and still got rejected. There’s no way a candidate passes without AI. The way their process works, it basically forces you to use AI.
+
+First stage, a take home task. I don’t give a fuck anymore, I just send them a solution generated in 5 minutes, don’t even check it.
+Then a zoom meeting, I launch the AI tool and don’t give a fuck. They want 100 percent accuracy anyway.
+
+I was honest at first and didn’t cheat, but even if you think too long it’s a problem for them and they will send you rejection.
+Now my stress level has never been lower. I don’t give a fuck, I just use AI for interviews. I wake up 5 minutes before the call, launch AI, and read what it generates for me.
+
+"
+1jktw8q,Would you use AI interview assistant to answer the worst or weirdest interview questions?,"So there I was, vibing through all the ""tell me about yourself"" BS in this Android tech role, feeling like I'm finally getting that W after 73 rejections... until the hiring manager whipped out his freaking iPhone 16pm.
+""Convince me to switch to Android.""
+Like bro, I studied Java stacks not damn sales pitches!
+How are we supposed to prep for these curveball questions?",https://www.reddit.com/r/careerguidance/comments/1jktw8q/would_you_use_ai_interview_assistant_to_answer/,3,careerguidance,"Would you use AI interview assistant to answer the worst or weirdest interview questions? So there I was, vibing through all the ""tell me about yourself"" BS in this Android tech role, feeling like I'm finally getting that W after 73 rejections... until the hiring manager whipped out his freaking iPhone 16pm.
+""Convince me to switch to Android.""
+Like bro, I studied Java stacks not damn sales pitches!
+How are we supposed to prep for these curveball questions?"
+1nnlr79,Looking for genuine advice and feedback. Can mock interviews using AI genuinely be helpful?,"Hi all, I’ve been working on a web app called ApplyEasy that helps with 2 pain points: 1. Tailoring your resume to a specific role (upload → AI refines → role-ready CV). 2. Practicing job interviews (AI interviewer via audio, with scoring + suggestions). I’d love to hear from this community: - Would you use an AI mock interview before the real one? - What features would actually help you land interviews faster? Need honest feedback before launch. If you want to test: [applyeasy.co]",https://www.reddit.com/r/careerguidance/comments/1nnlr79/looking_for_genuine_advice_and_feedback_can_mock/,1,careerguidance,"Looking for genuine advice and feedback. Can mock interviews using AI genuinely be helpful? Hi all, I’ve been working on a web app called ApplyEasy that helps with 2 pain points: 1. Tailoring your resume to a specific role (upload → AI refines → role-ready CV). 2. Practicing job interviews (AI interviewer via audio, with scoring + suggestions). I’d love to hear from this community: - Would you use an AI mock interview before the real one? - What features would actually help you land interviews faster? Need honest feedback before launch. If you want to test: [applyeasy.co]"
+1mtupp7,"Made a tool to help with interviews, how do I find the right people to use it?","I’ve been working on this thing I call AI Interview Copilot
+
+It listens to your interview, transcribes everything, and gives you correct answers in real time. If the interviewer gives you a task, it even takes screenshots and suggests the solution so you can just copy-paste.
+
+I used it myself to pass online tests and coding tasks.
+
+And honestly, I’ve realized something: building the tool is the easiest phase of a startup now. The real nightmare is marketing. You don’t just launch — you have to force Twitter/LinkedIn posts, pay for ads, or (my personal favorite) record those stupid TikToks showing how your tool works, which makes me feel like I’m 15 again.
+
+So yeah, here I am.
+
+What I realized though: nowadays, building the tool is the easiest phase of a startup. The real struggle is getting people to hear about it.
+
+So here I am, telling you about the tool I created. It is basically made for tech guys as you get the source code in GitHub for the lifetime access. So, if you are looking for something that would ease your job interview experience, comment below and I will share the link with you.",https://www.reddit.com/r/careerguidance/comments/1mtupp7/made_a_tool_to_help_with_interviews_how_do_i_find/,1,careerguidance,"Made a tool to help with interviews, how do I find the right people to use it? I’ve been working on this thing I call AI Interview Copilot
+
+It listens to your interview, transcribes everything, and gives you correct answers in real time. If the interviewer gives you a task, it even takes screenshots and suggests the solution so you can just copy-paste.
+
+I used it myself to pass online tests and coding tasks.
+
+And honestly, I’ve realized something: building the tool is the easiest phase of a startup now. The real nightmare is marketing. You don’t just launch — you have to force Twitter/LinkedIn posts, pay for ads, or (my personal favorite) record those stupid TikToks showing how your tool works, which makes me feel like I’m 15 again.
+
+So yeah, here I am.
+
+What I realized though: nowadays, building the tool is the easiest phase of a startup. The real struggle is getting people to hear about it.
+
+So here I am, telling you about the tool I created. It is basically made for tech guys as you get the source code in GitHub for the lifetime access. So, if you are looking for something that would ease your job interview experience, comment below and I will share the link with you."
